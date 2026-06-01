@@ -85,11 +85,11 @@ export default function LandingPage() {
       ]}
       mediaItems={[
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/young-woman-holding-fast-food-burgers-wooden-trays-outdoor_169016-43534.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/young-woman-holding-fast-food-burgers-wooden-trays-outdoor_169016-43534.jpg?_wi=1",
           imageAlt: "Delicious gourmet burger",
         },
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/chef-making-pizza-kitchen_1150-17794.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/chef-making-pizza-kitchen_1150-17794.jpg?_wi=1",
           imageAlt: "Appetizing pepperoni pizza",
         },
         {
@@ -129,7 +129,7 @@ export default function LandingPage() {
           description: "See real user ratings and reviews to choose top-rated spots and avoid disappointment.",
           bentoComponent: "reveal-icon",
           icon: Star,
-          imageSrc: "http://img.b2bpic.net/free-photo/young-woman-holding-fast-food-burgers-wooden-trays-outdoor_169016-43534.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/young-woman-holding-fast-food-burgers-wooden-trays-outdoor_169016-43534.jpg?_wi=2",
           imageAlt: "food guide logo flat design",
         },
         {
@@ -137,7 +137,7 @@ export default function LandingPage() {
           description: "Locate the nearest fast food joints, making it easy to grab a quick bite wherever you are.",
           bentoComponent: "reveal-icon",
           icon: MapPin,
-          imageSrc: "http://img.b2bpic.net/free-photo/chef-making-pizza-kitchen_1150-17794.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/chef-making-pizza-kitchen_1150-17794.jpg?_wi=2",
           imageAlt: "food guide logo flat design",
         },
         {
@@ -145,7 +145,7 @@ export default function LandingPage() {
           description: "From classic burgers to exotic Mexican, explore a wide array of cuisine types to satisfy any craving.",
           bentoComponent: "reveal-icon",
           icon: Utensils,
-          imageSrc: "http://img.b2bpic.net/free-photo/man-enjoying-burger-while-being-home-alone_23-2149527980.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/man-enjoying-burger-while-being-home-alone_23-2149527980.jpg?_wi=1",
           imageAlt: "food guide logo flat design",
         },
       ]}
@@ -177,7 +177,7 @@ export default function LandingPage() {
           description: "Head out and savor your perfect fast food experience, guided by us!",
         },
       ]}
-      imageSrc="http://img.b2bpic.net/free-photo/man-enjoying-burger-while-being-home-alone_23-2149527980.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/man-enjoying-burger-while-being-home-alone_23-2149527980.jpg?_wi=2"
       imageAlt="Person using a food delivery app on a smartphone"
       mediaAnimation="entrance-slide"
     />
